@@ -4,7 +4,7 @@
 Computer Science Student at ESI Algiers 🇩🇿
 </p>
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?color=FF69B4&center=true&vCenter=true&lines=Computer+Science+Student;Front+End+DeVeloper;Learning+Development;Building+small+Projects+%F0%9F%92%BB" />
+  <img src="https://readme-typing-svg.herokuapp.com?color=FF69B4&center=true&vCenter=true&lines=Computer+Science+Student;Front+End+DeVeloper;Learning+Development" />
 </p>
 
 ---
@@ -14,25 +14,17 @@ Computer Science Student at ESI Algiers 🇩🇿
   
 ##  Tech Stack & Tools
 <p>
-  <img src="https://skillicons.dev/icons?i=c,html,css,nextjs,tailwind,react,git,github,linux,vscode,figma,ps,pr" />
+  <img src="https://skillicons.dev/icons?i=c,java,html,css,nextjs,tailwind,react,git,github,linux,vscode,figma,ps,pr" />
 </p>
 
 ##  Currently Learning 
 <p>
-  <img src="https://skillicons.dev/icons?i=cpp,cs,python,java,ae" />
+  <img src="https://skillicons.dev/icons?i=cpp,cs,python,ae" />
 </p>
 
 
 
- 
-
----
-
-##  Projects
- Health Care Mobile App  
- 8086 Assembly Encryption Engine  
- Data Structures for Text Analysis  
- UI/UX App Designs  
+  
 
 
 
