@@ -14,12 +14,12 @@ Computer Science Student at ESI Algiers 🇩🇿
   
 ##  Tech Stack & Tools
 <p>
-  <img src="https://skillicons.dev/icons?i=c,java,html,css,nextjs,tailwind,react,git,github,linux,vscode,figma,ps,pr" />
+  <img src="https://skillicons.dev/icons?i=c,java,html,css,python,nextjs,tailwind,react,git,github,linux,vscode,figma,ps,pr" />
 </p>
 
 ##  Currently Learning 
 <p>
-  <img src="https://skillicons.dev/icons?i=cpp,cs,python,ae" />
+  <img src="https://skillicons.dev/icons?i=cpp,cs,ae" />
 </p>
 
 
